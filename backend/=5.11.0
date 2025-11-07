@@ -1,0 +1,20 @@
+Looking in indexes: https://pypi.org/simple, https://d33sy5i8bnduwe.cloudfront.net/simple/
+Collecting python-socketio
+  Downloading python_socketio-5.14.3-py3-none-any.whl.metadata (3.2 kB)
+Collecting bidict>=0.21.0 (from python-socketio)
+  Downloading bidict-0.23.1-py3-none-any.whl.metadata (8.7 kB)
+Collecting python-engineio>=4.11.0 (from python-socketio)
+  Downloading python_engineio-4.12.3-py3-none-any.whl.metadata (2.2 kB)
+Collecting simple-websocket>=0.10.0 (from python-engineio>=4.11.0->python-socketio)
+  Downloading simple_websocket-1.1.0-py3-none-any.whl.metadata (1.5 kB)
+Collecting wsproto (from simple-websocket>=0.10.0->python-engineio>=4.11.0->python-socketio)
+  Downloading wsproto-1.2.0-py3-none-any.whl.metadata (5.6 kB)
+Requirement already satisfied: h11<1,>=0.9.0 in /root/.venv/lib/python3.11/site-packages (from wsproto->simple-websocket>=0.10.0->python-engineio>=4.11.0->python-socketio) (0.16.0)
+Downloading python_socketio-5.14.3-py3-none-any.whl (79 kB)
+Downloading bidict-0.23.1-py3-none-any.whl (32 kB)
+Downloading python_engineio-4.12.3-py3-none-any.whl (59 kB)
+Downloading simple_websocket-1.1.0-py3-none-any.whl (13 kB)
+Downloading wsproto-1.2.0-py3-none-any.whl (24 kB)
+Installing collected packages: wsproto, bidict, simple-websocket, python-engineio, python-socketio
+
+Successfully installed bidict-0.23.1 python-engineio-4.12.3 python-socketio-5.14.3 simple-websocket-1.1.0 wsproto-1.2.0
